@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simulador Minimalista - Feed</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-container">
+    <header class="app-header">
+      <h1 class="brand">MiniSocial</h1>
+      <div class="meta">
+        <span id="postCount" class="post-count">0 publicaciones</span>
+      </div>
+    </header>
+
+    <!-- FORMULARIO DE PUBLICACIONES -->
+    <section class="composer card">
+      <form id="postForm" class="post-form" autocomplete="off" novalidate>
+        <div class="form-row">
+          <label for="title" class="sr-only">Título</label>
+          <input id="title" name="title" type="text" placeholder="Título" maxlength="80" />
+        </div>
+
+        <div class="form-row">
+          <label for="description" class="sr-only">Descripción</label>
+          <textarea id="description" name="description" rows="3" placeholder="Describe tu publicación... (mín. 5 caracteres)"></textarea>
+        </div>
+
+        <div class="form-row file-row">
+          <input id="image" name="image" type="file" accept="image/*" />
+          <div id="preview" class="preview" aria-hidden="true"></div>
+        </div>
+
+        <div class="form-actions">
+          <button id="publishBtn" class="btn primary" type="submit">Publicar</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- FEED -->
+    <section id="feed" class="feed">
+    </section>
+
+    <footer class="app-footer">
+      <small>Simulador Likes</small>
+    </footer>
+  </main>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
